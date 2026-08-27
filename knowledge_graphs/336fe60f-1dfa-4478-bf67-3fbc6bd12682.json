@@ -1,0 +1,109 @@
+{
+  "nodes": [
+    {
+      "id": "arduino",
+      "label": "Arduino"
+    },
+    {
+      "id": "microcontroller",
+      "label": "Microcontroller"
+    },
+    {
+      "id": "smart_home",
+      "label": "Smart Home"
+    },
+    {
+      "id": "smart_cities",
+      "label": "Smart Cities"
+    },
+    {
+      "id": "healthcare",
+      "label": "Healthcare"
+    },
+    {
+      "id": "wearable_devices",
+      "label": "Wearable Devices"
+    },
+    {
+      "id": "smart_traffic_management",
+      "label": "Smart Traffic Management"
+    },
+    {
+      "id": "smart_waste_management",
+      "label": "Smart Waste Management"
+    },
+    {
+      "id": "heart_rate_monitoring_system",
+      "label": "Heart Rate Monitoring System"
+    },
+    {
+      "id": "glucose_monitoring_device",
+      "label": "Glucose Monitoring Device"
+    },
+    {
+      "id": "smart_fitness_tracker",
+      "label": "Smart Fitness Tracker"
+    },
+    {
+      "id": "posture_monitoring_device",
+      "label": "Posture Monitoring Device"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "arduino",
+      "target": "microcontroller",
+      "label": "uses"
+    },
+    {
+      "source": "arduino",
+      "target": "smart_home",
+      "label": "enables"
+    },
+    {
+      "source": "arduino",
+      "target": "smart_cities",
+      "label": "enables"
+    },
+    {
+      "source": "arduino",
+      "target": "healthcare",
+      "label": "enables"
+    },
+    {
+      "source": "arduino",
+      "target": "wearable_devices",
+      "label": "enables"
+    },
+    {
+      "source": "smart_home",
+      "target": "smart_traffic_management",
+      "label": "related_to"
+    },
+    {
+      "source": "smart_home",
+      "target": "smart_waste_management",
+      "label": "related_to"
+    },
+    {
+      "source": "healthcare",
+      "target": "heart_rate_monitoring_system",
+      "label": "related_to"
+    },
+    {
+      "source": "healthcare",
+      "target": "glucose_monitoring_device",
+      "label": "related_to"
+    },
+    {
+      "source": "wearable_devices",
+      "target": "smart_fitness_tracker",
+      "label": "related_to"
+    },
+    {
+      "source": "wearable_devices",
+      "target": "posture_monitoring_device",
+      "label": "related_to"
+    }
+  ]
+}
